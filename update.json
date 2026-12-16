@@ -1,6 +1,6 @@
 {
-  "version": "0.15.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.15.0/DWMP006-0.15.0.zip",
-  "sha256": "FA9F4EC5DF9B904296AC834011607DEADB1536C28ABD2A7ACEE84467FE850B25",
-  "notes": "Reserve ammo sync: CarriedRifle.Spare List<int> for primary and sidearm replicated from host to remote fighter on client, together with pose/anim/weapon/ammo/hit state and ragdoll death pose"
+  "version": "0.16.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.16.0/DWMP006-0.16.0.zip",
+  "sha256": "D32E56807B1C73D54192A82A0844812614CF89FA766A66CF10F0FAE6F06A5FEE",
+  "notes": "In-process F7 lobby overlay window (lobby ID, copy ID button, role/transport/peer/status/RTT/jitter/tx/rx); reserve ammo Spare sync; full live pose/weapon/anim/hit state and ragdoll death pose"
 }
