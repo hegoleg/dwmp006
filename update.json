@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.6.0/DWMP006-0.6.0.zip",
-  "sha256": "2D2E46B07BF2356EBD496399C5125ECC7B54BB6F702B8C4E0F02E42178CA09CB",
-  "notes": "Хост-авторитетные HP/смерть (BloodLost, trauma, Dead) с синхронизацией на клиент и ragdoll KillOutright на главном потоке; меньше задержки и фризов (Steam INPUT unreliable-no-delay с дублированием, запись ввода только по новому пакету, без фоновых il2cpp-зондов); автозапуск боя, публичные сервера Spacewar, автообновление"
+  "version": "0.7.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.7.0/DWMP006-0.7.0.zip",
+  "sha256": "F831366160D549DB899955B3EE453F690CFD92E005BAB7BF076A3651C279572B",
+  "notes": "Ragdoll pose snapshots: хост снимает позы 15 частей ragdoll и шлёт MSG_POSE, клиент применяет Rigidbody.position/rotation на главном потоке; хост-авторитетные HP/смерть, автозапуск боя, низкая задержка ввода, публичные сервера Spacewar, автообновление"
 }
