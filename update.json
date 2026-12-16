@@ -1,6 +1,6 @@
 {
-  "version": "0.11.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.11.0/DWMP006-0.11.0.zip",
-  "sha256": "C68B3D8F8AE68E1512EBDED7100DACE606F1EEC4F53A78F138FD7C57E899BB9D",
-  "notes": "Weapon reloading state, chambered flags, loaded magazine ammo and kills sync for live remote fighter; 15-part pose interpolation; ragdoll death pose; authoritative HP/death; low latency; public Spacewar lobbies"
+  "version": "0.12.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.12.0/DWMP006-0.12.0.zip",
+  "sha256": "FD2CACC76B0D0C3677C5F778231A3C6FA57FD0D83096E7C139B2B16C683B6143",
+  "notes": "Live remote fighter sync now includes grenades count and lastRounds along with 15-part pose, weapon held/stowed, magazine rounds, chamber, reloading and kills; ragdoll death pose, authoritative HP/death, low latency"
 }
