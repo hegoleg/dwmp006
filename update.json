@@ -1,6 +1,6 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.12.0/DWMP006-0.12.0.zip",
-  "sha256": "FD2CACC76B0D0C3677C5F778231A3C6FA57FD0D83096E7C139B2B16C683B6143",
-  "notes": "Live remote fighter sync now includes grenades count and lastRounds along with 15-part pose, weapon held/stowed, magazine rounds, chamber, reloading and kills; ragdoll death pose, authoritative HP/death, low latency"
+  "version": "0.13.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.13.0/DWMP006-0.13.0.zip",
+  "sha256": "2158B2D2B8062AEB74D070B942028517E6978040E84598083E1E74BFC5014ED0",
+  "notes": "Live remote fighter sync adds brain animation state: Current mode, AlertStep, Severity, Suppression along with 15-part pose, weapon/ammo/reload/kills/grenades, ragdoll death pose and authoritative HP/death"
 }
