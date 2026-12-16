@@ -1,6 +1,6 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.13.0/DWMP006-0.13.0.zip",
-  "sha256": "2158B2D2B8062AEB74D070B942028517E6978040E84598083E1E74BFC5014ED0",
-  "notes": "Live remote fighter sync adds brain animation state: Current mode, AlertStep, Severity, Suppression along with 15-part pose, weapon/ammo/reload/kills/grenades, ragdoll death pose and authoritative HP/death"
+  "version": "0.14.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.14.0/DWMP006-0.14.0.zip",
+  "sha256": "BD03D2651AF53294246060786A01813C216235E0E06B3B1082C672CAC32FEA8F",
+  "notes": "Hit/wound event sync for live remote fighter: LastWoundSeverity and struck body part index mapped to ragdoll parts, plus pose/anim/weapon/ammo state and ragdoll death pose"
 }
