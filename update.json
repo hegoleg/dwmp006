@@ -1,6 +1,6 @@
 {
-  "version": "0.17.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.17.0/DWMP006-0.17.0.zip",
-  "sha256": "59913A054C8D169460EDFDF5B66388DD79F2A27EBB8AC6DF6A96DED37969B95D",
-  "notes": "F7 in-game lobby browser: public Steam server listbox, Refresh, Join selected, Rehost public lobby, copy ID, live RTT/status; reserve ammo Spare sync and full live pose/weapon/anim/hit sync"
+  "version": "0.18.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.18.0/DWMP006-0.18.0.zip",
+  "sha256": "E82F75325CB9291D7FDA13C0A82E00AD85507D2215300B22876ED4C9D80697F9",
+  "notes": "Startup stability fix: 2500 ms settle before Steam init/IL2CPP hooks to avoid UnityPlayer startup crash; F7 lobby browser/reconnect, reserve ammo sync, full live state sync"
 }
