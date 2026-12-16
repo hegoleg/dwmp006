@@ -1,6 +1,6 @@
 {
-  "version": "0.19.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.19.0/DWMP006-0.19.0.zip",
-  "sha256": "3DD70E3BAAEC3781922D2C16DD565FD24F81703CA2C590BECB67895FEA78A6C3",
-  "notes": "Startup stability: launcher waits 2.5 s after CreateProcess before any DLL injection and aborts with clear message if game exited; mod waits 2.5 s before Steam/hooks; F7 browser, reserve ammo, full live state sync"
+  "version": "0.20.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.20.0/DWMP006-0.20.0.zip",
+  "sha256": "984853B30133AB4128076B7047701BC48510836CE6F0E722CD1099B27E06C083",
+  "notes": "FPV drone replication: host streams FpvDrone.All poses, client spawns drone via FpvDrone.Launch (IL2CPP runtime invoke) on main thread, moves its Transform, hides on removal; plus startup settle and all prior sync features"
 }
