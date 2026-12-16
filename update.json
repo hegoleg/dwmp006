@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.4.0/DWMP006-0.4.0.zip",
-  "sha256": "8DCF3E365CF2DB7EF75C0780EC9397C5100F73D85563BB5D5CCC7A815EABB089",
-  "notes": "Автозапуск боя для обоих игроков, постоянные дуэльные миссии, низкая задержка ввода (250 Гц), публичные серверы Spacewar, автообновление через GitHub Releases API"
+  "version": "0.5.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.5.0/DWMP006-0.5.0.zip",
+  "sha256": "9A01D627F98632B85A339BA7BDCB7C9742FF711BCDAA463B2D8026EADAF91C0F",
+  "notes": "Меньше задержки и фризов: Steam INPUT unreliable-no-delay с тройным дублированием, запись ввода только по новому пакету, отключены фоновые il2cpp-зонды позиций, RTT/джиттер в логах; автозапуск боя и публичные серверы Spacewar"
 }
