@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.9.0/DWMP006-0.9.0.zip",
-  "sha256": "66FB7CED045B08C66011B284FDD43E718ABE8E3654C161CFBB157012B1D42D08",
-  "notes": "Live limb pose interpolation (15 ragdoll parts) + weapon Held/Stowed sync for remote fighter; ragdoll death pose; authoritative HP/death; low latency; public Spacewar lobbies"
+  "version": "0.10.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.10.0/DWMP006-0.10.0.zip",
+  "sha256": "2A5C537397FBE66C7AF3ABDF4B07D64D658E0ED6DC0CFF9D19DC27C36D6F89D9",
+  "notes": "Live 15-part remote fighter pose interpolation, weapon Held/Stowed + loaded ammo (CarriedRifle.Loaded) sync, ragdoll death pose, authoritative HP/death, low latency, public Spacewar lobbies"
 }
