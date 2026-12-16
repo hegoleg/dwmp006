@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.3.1/DWMP006-0.3.1.zip",
-  "sha256": "FF0CC76AC452D3BE401F87731C4DE393693BD0ECCD9717E3424DA354D67CFEA9",
-  "notes": "?????? ????????? ???????? Spacewar ? GUI; ????? hego"
+  "version": "0.4.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.4.0/DWMP006-0.4.0.zip",
+  "sha256": "8DCF3E365CF2DB7EF75C0780EC9397C5100F73D85563BB5D5CCC7A815EABB089",
+  "notes": "Автозапуск боя для обоих игроков, постоянные дуэльные миссии, низкая задержка ввода (250 Гц), публичные серверы Spacewar, автообновление через GitHub Releases API"
 }
