@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.8.0/DWMP006-0.8.0.zip",
-  "sha256": "36BE183485D2EF40D394CC6545FEFEA94BBAC350CD8A3FDF8388AAB512744733",
-  "notes": "Хост-авторитетная корневая поза живых бойцов (Pelvis Rigidbody) с интерполяцией на клиенте для удалённого бойца; репликация позы ragdoll 15 частей после смерти; хост-авторитетные HP/смерть, автозапуск, низкая задержка, публичные сервера Spacewar"
+  "version": "0.9.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.9.0/DWMP006-0.9.0.zip",
+  "sha256": "66FB7CED045B08C66011B284FDD43E718ABE8E3654C161CFBB157012B1D42D08",
+  "notes": "Live limb pose interpolation (15 ragdoll parts) + weapon Held/Stowed sync for remote fighter; ragdoll death pose; authoritative HP/death; low latency; public Spacewar lobbies"
 }
