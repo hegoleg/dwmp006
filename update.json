@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.16.0/DWMP006-0.16.0.zip",
-  "sha256": "D32E56807B1C73D54192A82A0844812614CF89FA766A66CF10F0FAE6F06A5FEE",
-  "notes": "In-process F7 lobby overlay window (lobby ID, copy ID button, role/transport/peer/status/RTT/jitter/tx/rx); reserve ammo Spare sync; full live pose/weapon/anim/hit state and ragdoll death pose"
+  "version": "0.17.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.17.0/DWMP006-0.17.0.zip",
+  "sha256": "59913A054C8D169460EDFDF5B66388DD79F2A27EBB8AC6DF6A96DED37969B95D",
+  "notes": "F7 in-game lobby browser: public Steam server listbox, Refresh, Join selected, Rehost public lobby, copy ID, live RTT/status; reserve ammo Spare sync and full live pose/weapon/anim/hit sync"
 }
