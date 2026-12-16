@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
-  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.18.0/DWMP006-0.18.0.zip",
-  "sha256": "E82F75325CB9291D7FDA13C0A82E00AD85507D2215300B22876ED4C9D80697F9",
-  "notes": "Startup stability fix: 2500 ms settle before Steam init/IL2CPP hooks to avoid UnityPlayer startup crash; F7 lobby browser/reconnect, reserve ammo sync, full live state sync"
+  "version": "0.19.0",
+  "url": "https://github.com/hegoleg/dwmp006/releases/download/v0.19.0/DWMP006-0.19.0.zip",
+  "sha256": "3DD70E3BAAEC3781922D2C16DD565FD24F81703CA2C590BECB67895FEA78A6C3",
+  "notes": "Startup stability: launcher waits 2.5 s after CreateProcess before any DLL injection and aborts with clear message if game exited; mod waits 2.5 s before Steam/hooks; F7 browser, reserve ammo, full live state sync"
 }
